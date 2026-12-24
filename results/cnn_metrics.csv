@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1_score,training_time_seconds,prediction_time_seconds
+CNN,1.0,1.0,1.0,1.0,204.8217633999884,2.8087104000151157
